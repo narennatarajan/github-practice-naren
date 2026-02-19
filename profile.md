@@ -13,3 +13,6 @@ I want to improve my GitHub skills and understand real-world development workflo
 
 ## Fun Fact
 I enjoy solving coding problems daily!
+
+## Why These Changes?
+This helps practice GitHub workflow and understand pull requests.
